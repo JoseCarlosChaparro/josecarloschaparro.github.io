@@ -15,6 +15,8 @@ import subprocess
 import sys
 
 OK, WARN, BAD = "  OK  ", " AVISO", " FALLA"
+# El CV público se compila sin teléfono (tools/build_cv.sh); solo la copia privada lo lleva.
+OPTIONAL_FIELDS = frozenset({"teléfono"})
 
 
 def run(*cmd):
@@ -55,6 +57,8 @@ def main(pdf):
         m = re.search(pat, raw)
         if m:
             print(f"{OK} {name:9s} -> {m.group(0)}")
+        elif name in OPTIONAL_FIELDS:
+            print(f"{WARN} {name:9s} -> ausente (normal en el CV público)")
         else:
             print(f"{BAD} {name:9s} -> no extraíble")
             problems += 1
