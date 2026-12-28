@@ -136,6 +136,8 @@
     {\Huge\bfseries\color{accent} JOSÉ CARLOS CHAPARRO}\\[1pt]
     {\large \ifbackend Software Engineer $\cdot$ Backend \& Infrastructure\else Software Engineer $\cdot$ Full Stack \& Platform\fi}\\[2pt]
     \footnotesize
+    % The phone is passed at build time (tools/build_cv.sh) so it never lands in this public repo.
+    \ifdefined\cvphone \cvphone{} | \fi
     \href{mailto:jc_chaparro@hotmail.com}{jc\_chaparro@hotmail.com} | \href{https://www.linkedin.com/in/jose-c-chaparro/}{linkedin.com/in/jose-c-chaparro} | \href{https://github.com/JoseCarlosChaparro}{github.com/JoseCarlosChaparro} | \href{https://www.josechaparro.com}{josechaparro.com}\\[1pt]
     Chihuahua, MX $\cdot$ Open to remote / US relocation $\cdot$ \textbf{Mexican \& US citizen (no sponsorship required)} $\cdot$ Spanish (native) / English (B2)
 \end{center}
